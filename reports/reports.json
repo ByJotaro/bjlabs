@@ -4206,6 +4206,12 @@
   "url": "reports/h2opark-ru.html"
  },
  {
+  "domain": "hamal.md",
+  "slug": "hamal-md",
+  "score": 30,
+  "url": "reports/hamal-md.html"
+ },
+ {
   "domain": "handmade-system.ru",
   "slug": "handmade-system-ru",
   "score": 64,
@@ -4438,6 +4444,12 @@
   "slug": "iek-ru",
   "score": 52,
   "url": "reports/iek-ru.html"
+ },
+ {
+  "domain": "ifly.md",
+  "slug": "ifly-md",
+  "score": 91,
+  "url": "reports/ifly-md.html"
  },
  {
   "domain": "ihlasufa.ru",
@@ -8074,6 +8086,12 @@
   "slug": "salon1c-ru",
   "score": 77,
   "url": "reports/salon1c-ru.html"
+ },
+ {
+  "domain": "salubris.md",
+  "slug": "salubris-md",
+  "score": 27,
+  "url": "reports/salubris-md.html"
  },
  {
   "domain": "salvadentsmile.md",
