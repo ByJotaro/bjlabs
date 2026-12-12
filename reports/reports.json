@@ -978,6 +978,12 @@
   "url": "reports/aton23-ru.html"
  },
  {
+  "domain": "attesto.app",
+  "slug": "attesto-app",
+  "score": 74,
+  "url": "reports/attesto-app.html"
+ },
+ {
   "domain": "audiomastershop.ru",
   "slug": "audiomastershop-ru",
   "score": 61,
