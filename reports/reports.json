@@ -2082,6 +2082,12 @@
   "url": "reports/chinchinmd-choiceqr-com.html"
  },
  {
+  "domain": "chinu.pro",
+  "slug": "chinu-pro",
+  "score": 86,
+  "url": "reports/chinu-pro.html"
+ },
+ {
   "domain": "chipdip.ru",
   "slug": "chipdip-ru",
   "score": 55,
@@ -9388,6 +9394,12 @@
   "slug": "webshift-dev",
   "score": 80,
   "url": "reports/webshift-dev.html"
+ },
+ {
+  "domain": "wineshop.md",
+  "slug": "wineshop-md",
+  "score": 92,
+  "url": "reports/wineshop-md.html"
  },
  {
   "domain": "www.faladental.com",
