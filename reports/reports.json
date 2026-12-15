@@ -4860,6 +4860,12 @@
   "url": "reports/kassir-ru.html"
  },
  {
+  "domain": "katana.md",
+  "slug": "katana-md",
+  "score": 94,
+  "url": "reports/katana-md.html"
+ },
+ {
   "domain": "katanasushi.md",
   "slug": "katanasushi-md",
   "score": 79,
@@ -8488,6 +8494,12 @@
   "slug": "starkebab-md",
   "score": 59,
   "url": "reports/starkebab-md.html"
+ },
+ {
+  "domain": "startica.md",
+  "slug": "startica-md",
+  "score": 92,
+  "url": "reports/startica-md.html"
  },
  {
   "domain": "sto-md.ru",
