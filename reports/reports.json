@@ -4254,6 +4254,12 @@
   "url": "reports/havalpro-ufa-ru.html"
  },
  {
+  "domain": "heliportufa.ru",
+  "slug": "heliportufa-ru",
+  "score": 71,
+  "url": "reports/heliportufa-ru.html"
+ },
+ {
   "domain": "hi-tech.md",
   "slug": "hi-tech-md",
   "score": 73,
@@ -7744,6 +7750,12 @@
   "slug": "redroyalhotel-ru",
   "score": 73,
   "url": "reports/redroyalhotel-ru.html"
+ },
+ {
+  "domain": "regatulsahului.md",
+  "slug": "regatulsahului-md",
+  "score": 95,
+  "url": "reports/regatulsahului-md.html"
  },
  {
   "domain": "reginapacis.org",
