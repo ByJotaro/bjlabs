@@ -7188,6 +7188,12 @@
   "url": "reports/perevozkiufa-ru.html"
  },
  {
+  "domain": "personalresurs.ru",
+  "slug": "personalresurs-ru",
+  "score": 80,
+  "url": "reports/personalresurs-ru.html"
+ },
+ {
   "domain": "petrovsky-prichal.ru",
   "slug": "petrovsky-prichal-ru",
   "score": 67,
@@ -8782,6 +8788,12 @@
   "slug": "tesoro-hotel-ru",
   "score": 70,
   "url": "reports/tesoro-hotel-ru.html"
+ },
+ {
+  "domain": "tgrafika.ru",
+  "slug": "tgrafika-ru",
+  "score": 73,
+  "url": "reports/tgrafika-ru.html"
  },
  {
   "domain": "thebox.md",
